@@ -1,0 +1,153 @@
+:root {
+    color-scheme: light;
+    --page-background: #f3f6fa;
+    --surface: #ffffff;
+    --text-primary: #1d2b3a;
+    --text-muted: #637386;
+    --brand: #244b75;
+    --brand-hover: #1b3c60;
+    --border: #dce4ec;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top left, #e8f0f8 0, transparent 38rem),
+        var(--page-background);
+    color: var(--text-primary);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+main.container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.navbar.bg-primary {
+    background-color: var(--brand) !important;
+}
+
+.navbar .navbar-brand {
+    letter-spacing: 0.01em;
+}
+
+.navbar .nav-link {
+    padding-right: 0.9rem;
+    padding-left: 0.9rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+}
+
+.text-secondary {
+    color: var(--text-muted) !important;
+}
+
+.card {
+    background-color: var(--surface);
+    border-radius: 0.8rem;
+}
+
+.btn {
+    border-radius: 0.5rem;
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--brand);
+    --bs-btn-border-color: var(--brand);
+    --bs-btn-hover-bg: var(--brand-hover);
+    --bs-btn-hover-border-color: var(--brand-hover);
+    --bs-btn-active-bg: var(--brand-hover);
+    --bs-btn-active-border-color: var(--brand-hover);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--brand);
+    --bs-btn-border-color: #9aafc4;
+    --bs-btn-hover-bg: var(--brand);
+    --bs-btn-hover-border-color: var(--brand);
+    --bs-btn-active-bg: var(--brand-hover);
+}
+
+.form-label {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    min-height: 2.75rem;
+    border-color: var(--border);
+    border-radius: 0.5rem;
+    color: var(--text-primary);
+}
+
+.form-control::placeholder {
+    color: #8997a6;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7897b6;
+    box-shadow: 0 0 0 0.2rem rgb(36 75 117 / 14%);
+}
+
+.table {
+    --bs-table-bg: var(--surface);
+    --bs-table-hover-bg: #f2f6fa;
+    color: var(--text-primary);
+}
+
+.table thead th {
+    padding: 0.9rem 0.85rem;
+    border-bottom-color: var(--border);
+    color: #526579;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 0.85rem;
+    border-color: #e8edf2;
+    vertical-align: middle;
+}
+
+.table-responsive {
+    border-radius: 0.8rem;
+}
+
+.alert {
+    border-radius: 0.65rem;
+}
+
+.invalid-feedback {
+    font-size: 0.875rem;
+}
+
+@media (max-width: 575.98px) {
+    main.container {
+        padding-top: 1.25rem;
+        padding-bottom: 2rem;
+    }
+
+    .table tbody td {
+        padding: 0.7rem;
+    }
+}
